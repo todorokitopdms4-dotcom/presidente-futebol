@@ -1,0 +1,7 @@
+{
+  "appId": "com.simulador.presidentefutebol",
+  "appName": "Presidente de Futebol",
+  "webDir": "www",
+  "backgroundColor": "#07090b",
+  "android": { "backgroundColor": "#07090b" }
+}
